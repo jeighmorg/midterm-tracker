@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-16T22:05:04.085Z",
+  "fetchedAt": "2026-11-23T23:55:03.761Z",
   "source": "Wikipedia: each state's 2026 Senate election article infobox",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026_United_States_Senate_elections",
   "states": {
@@ -15,7 +15,7 @@
     ],
     "AK": [
       {
-        "name": "Mary Peltola",
+        "name": "'''[[Mary Peltola]]'''",
         "party": "D"
       },
       {
@@ -105,7 +105,7 @@
     ],
     "KS": [
       {
-        "name": "'''[[Adam Hamilton (pastor)|Adam Hamilton]]'''",
+        "name": "'''[[Adam Hamilton]]'''",
         "party": "D"
       },
       {
@@ -289,7 +289,7 @@
         "party": "D"
       },
       {
-        "name": "[[Darline Graham]] (replaced [[Lindsey Graham]])",
+        "name": "[[Darline Graham]] (replaced [[Lindsey Graham]]†)",
         "party": "R"
       }
     ],

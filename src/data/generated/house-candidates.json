@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-16T22:02:01.837Z",
+  "fetchedAt": "2026-11-23T23:52:01.780Z",
   "source": "Wikipedia: each state's 2026 House election article infoboxes",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections",
   "districts": {
@@ -75,7 +75,7 @@
     ],
     "AK-00": [
       {
-        "name": "Nick Begich III",
+        "name": "'''[[Nick Begich III]]'''",
         "party": "R"
       },
       {
@@ -245,7 +245,7 @@
     ],
     "CA-04": [
       {
-        "name": "Eric Jones",
+        "name": "'''[[Eric Jones (politician)|Eric Jones]]'''",
         "party": "D"
       },
       {
@@ -435,7 +435,7 @@
     ],
     "CA-23": [
       {
-        "name": "Jay Obernolte",
+        "name": "'''[[Jay Obernolte]]'''",
         "party": "R"
       },
       {
@@ -935,7 +935,7 @@
     ],
     "FL-07": [
       {
-        "name": "Ryan Elijah",
+        "name": "'''[[Ryan Elijah]]'''",
         "party": "R"
       },
       {
@@ -955,7 +955,7 @@
     ],
     "FL-09": [
       {
-        "name": "Darren Soto",
+        "name": "'''[[Darren Soto]]'''",
         "party": "D"
       },
       {
@@ -1295,7 +1295,7 @@
     ],
     "HI-01": [
       {
-        "name": "Ed Case",
+        "name": "'''[[Ed Case]]'''",
         "party": "D"
       },
       {
@@ -1305,7 +1305,7 @@
     ],
     "HI-02": [
       {
-        "name": "Jill Tokuda",
+        "name": "'''[[Jill Tokuda]]'''",
         "party": "D"
       },
       {
@@ -1635,7 +1635,7 @@
     ],
     "KS-01": [
       {
-        "name": "Tracey Mann",
+        "name": "'''[[Tracey Mann]]'''",
         "party": "R"
       },
       {
@@ -1645,7 +1645,7 @@
     ],
     "KS-02": [
       {
-        "name": "Derek Schmidt",
+        "name": "'''[[Derek Schmidt]]'''",
         "party": "R"
       },
       {
@@ -1655,7 +1655,7 @@
     ],
     "KS-03": [
       {
-        "name": "Sharice Davids",
+        "name": "'''[[Sharice Davids]]'''",
         "party": "D"
       },
       {
@@ -1665,7 +1665,7 @@
     ],
     "KS-04": [
       {
-        "name": "Ron Estes",
+        "name": "'''[[Ron Estes]]'''",
         "party": "R"
       },
       {
@@ -2191,7 +2191,7 @@
     ],
     "MS-01": [
       {
-        "name": "Trent Kelly",
+        "name": "'''[[Trent Kelly]]'''",
         "party": "R"
       },
       {
@@ -2201,7 +2201,7 @@
     ],
     "MS-02": [
       {
-        "name": "Bennie Thompson",
+        "name": "'''[[Bennie Thompson]]'''",
         "party": "D"
       },
       {
@@ -2211,7 +2211,7 @@
     ],
     "MS-03": [
       {
-        "name": "Michael Guest",
+        "name": "'''[[Michael Guest (politician)|Michael Guest]]'''",
         "party": "R"
       },
       {
@@ -2221,7 +2221,7 @@
     ],
     "MS-04": [
       {
-        "name": "Mike Ezell",
+        "name": "'''[[Mike Ezell]]'''",
         "party": "R"
       },
       {
@@ -2401,7 +2401,7 @@
     ],
     "NH-01": [
       {
-        "name": "Stefany Shaheen",
+        "name": "'''[[Stefany Shaheen]]'''",
         "party": "D"
       },
       {
@@ -2411,7 +2411,7 @@
     ],
     "NH-02": [
       {
-        "name": "Maggie Goodlander",
+        "name": "'''[[Maggie Goodlander]]'''",
         "party": "D"
       },
       {
@@ -2541,7 +2541,7 @@
     ],
     "NM-01": [
       {
-        "name": "Melanie Stansbury",
+        "name": "'''[[Melanie Stansbury]]'''",
         "party": "D"
       },
       {
@@ -2551,7 +2551,7 @@
     ],
     "NM-02": [
       {
-        "name": "Gabe Vasquez",
+        "name": "'''[[Gabe Vasquez]]'''",
         "party": "D"
       },
       {
@@ -2561,7 +2561,7 @@
     ],
     "NM-03": [
       {
-        "name": "Teresa Leger Fernández",
+        "name": "'''[[Teresa Leger Fernández]]'''",
         "party": "D"
       },
       {
@@ -2871,7 +2871,7 @@
     ],
     "NC-05": [
       {
-        "name": "Chuck Hubbard",
+        "name": "'''[[Chuck Hubbard]]'''",
         "party": "D"
       },
       {
@@ -2891,7 +2891,7 @@
     ],
     "NC-07": [
       {
-        "name": "David Rouzer",
+        "name": "'''[[David Rouzer]]'''",
         "party": "R"
       },
       {
@@ -2921,7 +2921,7 @@
     ],
     "NC-10": [
       {
-        "name": "Pat Harrigan",
+        "name": "'''[[Pat Harrigan]]'''",
         "party": "R"
       },
       {
@@ -2951,7 +2951,7 @@
     ],
     "NC-13": [
       {
-        "name": "'''[[Paul Barringer (attorney)|Paul Barringer]]'''",
+        "name": "'''[[Paul Barringer (politician)|Paul Barringer]]'''",
         "party": "D"
       },
       {
@@ -3161,7 +3161,7 @@
     ],
     "OK-04": [
       {
-        "name": "Tom Cole",
+        "name": "'''[[Tom Cole]]'''",
         "party": "R"
       },
       {
@@ -3901,7 +3901,7 @@
     ],
     "TX-31": [
       {
-        "name": "John Carter",
+        "name": "'''[[John Carter (Texas politician)|John Carter]]'''",
         "party": "R"
       },
       {
@@ -3911,17 +3911,17 @@
     ],
     "TX-32": [
       {
-        "name": "Dan Barrios",
-        "party": "D"
+        "name": "'''[[Jace Yarbrough]]'''",
+        "party": "R"
       },
       {
-        "name": "Jace Yarbrough",
-        "party": "R"
+        "name": "Dan Barrios",
+        "party": "D"
       }
     ],
     "TX-33": [
       {
-        "name": "Colin Allred",
+        "name": "'''[[Colin Allred]]'''",
         "party": "D"
       },
       {
@@ -3931,7 +3931,7 @@
     ],
     "TX-34": [
       {
-        "name": "Vicente Gonzalez",
+        "name": "'''[[Vicente Gonzalez (American politician)|Vicente Gonzalez]]'''",
         "party": "D"
       },
       {
@@ -3941,7 +3941,7 @@
     ],
     "TX-35": [
       {
-        "name": "Johnny C. Garcia",
+        "name": "'''[[Johnny Garcia (politician)|Johnny Garcia]]'''",
         "party": "D"
       },
       {
@@ -3951,7 +3951,7 @@
     ],
     "TX-36": [
       {
-        "name": "Brian Babin",
+        "name": "'''[[Brian Babin]]'''",
         "party": "R"
       },
       {
@@ -3961,7 +3961,7 @@
     ],
     "TX-37": [
       {
-        "name": "Greg Casar",
+        "name": "'''[[Greg Casar]]'''",
         "party": "D"
       },
       {
@@ -3971,7 +3971,7 @@
     ],
     "TX-38": [
       {
-        "name": "Jon Bonck",
+        "name": "'''[[Jon Bonck]]'''",
         "party": "R"
       },
       {

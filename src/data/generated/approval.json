@@ -1,10 +1,10 @@
 {
-  "asOf": "November 12, 2026",
-  "fetchedAt": "2026-11-16T21:54:34.036Z",
+  "asOf": "November 19, 2026",
+  "fetchedAt": "2026-11-23T23:44:53.901Z",
   "approvePercent": 36.3,
-  "disapprovePercent": 60.9,
-  "unsurePercent": 2.7,
-  "netText": "−24.6%",
+  "disapprovePercent": 61.1,
+  "unsurePercent": 2.5,
+  "netText": "−24.8%",
   "source": "Wikipedia presidential approval polling average (Ballotpedia, CNN, DDHQ, FiftyPlusOne, Race to the WH, RealClearPolitics, Silver Bulletin, The Economist, NYT, VoteHub)",
   "sourceUrl": "https://en.wikipedia.org/wiki/Opinion_polling_on_the_second_Trump_presidency"
 }
