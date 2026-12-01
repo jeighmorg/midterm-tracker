@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-24T00:05:53.624Z",
+  "fetchedAt": "2026-12-01T02:06:01.412Z",
   "source": "FEC (Federal Election Commission): candidate financial totals",
   "sourceUrl": "https://api.open.fec.gov/developers/",
   "cycle": 2026,
@@ -299,9 +299,9 @@
         "cashOnHand": 1541078.69
       },
       "Mike Thompson": {
-        "receipts": 5482944.34,
+        "receipts": 5484944.34,
         "disbursements": 5290993.22,
-        "cashOnHand": 1401439.52
+        "cashOnHand": 1403439.52
       }
     },
     "CA-05": {
@@ -474,9 +474,9 @@
         "cashOnHand": 5467202.48
       },
       "Peter Verbica": {
-        "receipts": 85541.19,
-        "disbursements": 78720.05,
-        "cashOnHand": 6821.14
+        "receipts": 85741.19,
+        "disbursements": 85741.19,
+        "cashOnHand": 0
       }
     },
     "CA-20": {
@@ -661,9 +661,9 @@
         "cashOnHand": 244896.64
       },
       "Mike Cargile": {
-        "receipts": 9799,
-        "disbursements": 9821.96,
-        "cashOnHand": 447.81
+        "receipts": 9999,
+        "disbursements": 9845.56,
+        "cashOnHand": 624.21
       }
     },
     "CA-36": {
@@ -759,9 +759,9 @@
     },
     "CA-44": {
       "Genevieve Angel": {
-        "receipts": 21826.25,
-        "disbursements": 10882.23,
-        "cashOnHand": 10944.02
+        "receipts": 22076.25,
+        "disbursements": 17263.6,
+        "cashOnHand": 4812.65
       }
     },
     "CA-45": {
@@ -855,9 +855,9 @@
         "cashOnHand": 317661.81
       },
       "Jeff Belle": {
-        "receipts": 26538.06,
-        "disbursements": 26456.35,
-        "cashOnHand": 81.71
+        "receipts": 27833.11,
+        "disbursements": 27833.11,
+        "cashOnHand": 0
       }
     },
     "CO-01": {
@@ -975,9 +975,9 @@
         "cashOnHand": 385577.84
       },
       "George Austin": {
-        "receipts": 314977.26,
-        "disbursements": 218265.18,
-        "cashOnHand": 96712.08
+        "receipts": 318572.98,
+        "disbursements": 258826.47,
+        "cashOnHand": 59746.51
       }
     },
     "CT-03": {
@@ -1246,9 +1246,9 @@
         "cashOnHand": 506211.41
       },
       "Victor Arias": {
-        "receipts": 69983.08,
-        "disbursements": 54565.93,
-        "cashOnHand": 15417.15
+        "receipts": 74394.41,
+        "disbursements": 71895.6,
+        "cashOnHand": 2498.81
       }
     },
     "FL-20": {
@@ -1331,7 +1331,7 @@
       }
     },
     "FL-27": {
-      "Maria Elvira Salazar": {
+      "'''[[Maria Elvira Salazar]]'''": {
         "receipts": 2519401.34,
         "disbursements": 2249750.07,
         "cashOnHand": 1680478.41
@@ -1514,9 +1514,9 @@
     },
     "HI-01": {
       "'''[[Ed Case]]'''": {
-        "receipts": 1339008.35,
-        "disbursements": 1205991.98,
-        "cashOnHand": 449674.45
+        "receipts": 1380101.29,
+        "disbursements": 1292885.85,
+        "cashOnHand": 403873.52
       },
       "Adriel Lam": {
         "receipts": 0,
@@ -1561,7 +1561,7 @@
       }
     },
     "IL-01": {
-      "Jonathan Jackson": {
+      "'''[[Jonathan Jackson (Illinois politician)|Jonathan Jackson]]'''": {
         "receipts": 539051.41,
         "disbursements": 552669.67,
         "cashOnHand": 40069.83
@@ -1573,7 +1573,7 @@
       }
     },
     "IL-02": {
-      "Donna Miller": {
+      "'''[[Donna Miller]]'''": {
         "receipts": 2700312.85,
         "disbursements": 2607906.11,
         "cashOnHand": 92406.74
@@ -1585,7 +1585,7 @@
       }
     },
     "IL-03": {
-      "Delia Ramirez": {
+      "'''[[Delia Ramirez]]'''": {
         "receipts": 1626337.17,
         "disbursements": 1180016.37,
         "cashOnHand": 913892.2
@@ -1609,7 +1609,7 @@
       }
     },
     "IL-05": {
-      "Mike Quigley": {
+      "'''[[Mike Quigley]]'''": {
         "receipts": 998074.45,
         "disbursements": 1076593.96,
         "cashOnHand": 1102663.88
@@ -1621,7 +1621,7 @@
       }
     },
     "IL-06": {
-      "Sean Casten": {
+      "'''[[Sean Casten]]'''": {
         "receipts": 2516549.09,
         "disbursements": 2188308.78,
         "cashOnHand": 1022382.81
@@ -1633,7 +1633,7 @@
       }
     },
     "IL-07": {
-      "La Shawn Ford": {
+      "'''[[La Shawn Ford]]'''": {
         "receipts": 819320.56,
         "disbursements": 725848.5,
         "cashOnHand": 93472.06
@@ -1645,7 +1645,7 @@
       }
     },
     "IL-08": {
-      "Melissa Bean": {
+      "'''[[Melissa Bean]]'''": {
         "receipts": 2457207.28,
         "disbursements": 2155493.75,
         "cashOnHand": 301713.53
@@ -1657,7 +1657,7 @@
       }
     },
     "IL-09": {
-      "Daniel Biss": {
+      "'''[[Daniel Biss]]'''": {
         "receipts": 3446462.65,
         "disbursements": 2837579.86,
         "cashOnHand": 608882.79
@@ -1669,7 +1669,7 @@
       }
     },
     "IL-10": {
-      "Brad Schneider": {
+      "'''[[Brad Schneider]]'''": {
         "receipts": 3657881.54,
         "disbursements": 2922149.42,
         "cashOnHand": 1707158.21
@@ -1681,7 +1681,7 @@
       }
     },
     "IL-11": {
-      "Bill Foster": {
+      "'''[[Bill Foster (politician)|Bill Foster]]'''": {
         "receipts": 2588027.45,
         "disbursements": 1508902.74,
         "cashOnHand": 2629689.37
@@ -1693,19 +1693,19 @@
       }
     },
     "IL-12": {
-      "Mike Bost": {
+      "'''[[Mike Bost]]'''": {
         "receipts": 1617352.95,
         "disbursements": 1124840.2,
         "cashOnHand": 844808.76
       },
       "Julie Fortier": {
-        "receipts": 161510.74,
-        "disbursements": 127866.39,
-        "cashOnHand": 33644.35
+        "receipts": 181053.14,
+        "disbursements": 172229.32,
+        "cashOnHand": 8823.82
       }
     },
     "IL-13": {
-      "Nikki Budzinski": {
+      "'''[[Nikki Budzinski]]'''": {
         "receipts": 3654995.97,
         "disbursements": 2487921.87,
         "cashOnHand": 2951806.45
@@ -1717,7 +1717,7 @@
       }
     },
     "IL-14": {
-      "Lauren Underwood": {
+      "'''[[Lauren Underwood]]'''": {
         "receipts": 2848041.74,
         "disbursements": 2747287.27,
         "cashOnHand": 1155856.49
@@ -1729,19 +1729,19 @@
       }
     },
     "IL-15": {
-      "Mary Miller": {
+      "'''[[Mary Miller (politician)|Mary Miller]]'''": {
         "receipts": 1862237.52,
         "disbursements": 1597957.79,
         "cashOnHand": 910536.07
       },
       "Jennifer Todd": {
-        "receipts": 210096.75,
-        "disbursements": 172911.15,
-        "cashOnHand": 37185.6
+        "receipts": 228807.4,
+        "disbursements": 208275.91,
+        "cashOnHand": 20531.49
       }
     },
     "IL-16": {
-      "Darin LaHood": {
+      "'''[[Darin LaHood]]'''": {
         "receipts": 4205602.32,
         "disbursements": 3738426.54,
         "cashOnHand": 5988458.85
@@ -1753,7 +1753,7 @@
       }
     },
     "IL-17": {
-      "Eric Sorensen": {
+      "'''[[Eric Sorensen (politician)|Eric Sorensen]]'''": {
         "receipts": 2657085.16,
         "disbursements": 1480016.95,
         "cashOnHand": 1289862.49
@@ -1789,19 +1789,19 @@
       }
     },
     "IN-03": {
-      "'''[[Marlin Stutzman]]  '''": {
+      "'''[[Marlin Stutzman]]'''": {
         "receipts": 967094.9,
         "disbursements": 915364.11,
         "cashOnHand": 101047.75
       },
       "Kelly Thompson": {
-        "receipts": 347103.35,
-        "disbursements": 293121.91,
-        "cashOnHand": 53981.44
+        "receipts": 405602.26,
+        "disbursements": 401595.66,
+        "cashOnHand": 4006.6
       }
     },
     "IN-04": {
-      "'''[[Jim Baird   (politician)|Jim Baird]]  '''": {
+      "'''[[Jim Baird (politician)|Jim Baird]]'''": {
         "receipts": 604799.61,
         "disbursements": 709054.59,
         "cashOnHand": 110354.75
@@ -1916,8 +1916,8 @@
       },
       "Dave Dawson": {
         "receipts": 277286.09,
-        "disbursements": 273272.77,
-        "cashOnHand": 4013.32
+        "disbursements": 277286.09,
+        "cashOnHand": 0
       }
     },
     "KS-01": {
@@ -1939,9 +1939,9 @@
         "cashOnHand": 457585.77
       },
       "Don Coover": {
-        "receipts": 1363193.3,
-        "disbursements": 1131517.5,
-        "cashOnHand": 231675.8
+        "receipts": 1555125.06,
+        "disbursements": 1528361.73,
+        "cashOnHand": 26763.33
       }
     },
     "KS-03": {
@@ -1987,8 +1987,8 @@
         "cashOnHand": 1447295.54
       },
       "Megan Wingfield": {
-        "receipts": 9584.49,
-        "disbursements": 7832.25,
+        "receipts": 18055.19,
+        "disbursements": 16284.34,
         "cashOnHand": 1270.59
       }
     },
@@ -2228,7 +2228,7 @@
       }
     },
     "MA-01": {
-      "Richard Neal": {
+      "'''[[Richard Neal]]'''": {
         "receipts": 3112617.01,
         "disbursements": 5095425.77,
         "cashOnHand": 1878102.25
@@ -2247,7 +2247,7 @@
       }
     },
     "MA-03": {
-      "Lori Trahan": {
+      "'''[[Lori Trahan]]'''": {
         "receipts": 1878706.73,
         "disbursements": 1542590.81,
         "cashOnHand": 1791267.16
@@ -2259,7 +2259,7 @@
       }
     },
     "MA-04": {
-      "Jake Auchincloss": {
+      "'''[[Jake Auchincloss]]'''": {
         "receipts": 3935406.36,
         "disbursements": 1441803.79,
         "cashOnHand": 7476829.34
@@ -2278,7 +2278,7 @@
       }
     },
     "MA-06": {
-      "Dan Koh": {
+      "'''[[Dan Koh]]'''": {
         "receipts": 5383420.65,
         "disbursements": 4302769.83,
         "cashOnHand": 1081990.54
@@ -2297,7 +2297,7 @@
       }
     },
     "MA-08": {
-      "Stephen Lynch": {
+      "'''[[Stephen Lynch (politician)|Stephen Lynch]]'''": {
         "receipts": 1060202.73,
         "disbursements": 1647754.55,
         "cashOnHand": 501172.04
@@ -2309,7 +2309,7 @@
       }
     },
     "MA-09": {
-      "Bill Keating": {
+      "'''[[Bill Keating (politician)|Bill Keating]]'''": {
         "receipts": 553689.68,
         "disbursements": 758937.14,
         "cashOnHand": 460620.04
@@ -2477,7 +2477,7 @@
       }
     },
     "MN-01": {
-      "'''[[Jake Johnson (Minnesota politician)|Jake Johnson]]'''": {
+      "Jake Johnson": {
         "receipts": 3507568.36,
         "disbursements": 2946474.85,
         "cashOnHand": 561093.51
@@ -2694,9 +2694,9 @@
         "cashOnHand": 962364.48
       },
       "Missi Hesketh": {
-        "receipts": 66639.85,
-        "disbursements": 60168.93,
-        "cashOnHand": 45851.95
+        "receipts": 75584.85,
+        "disbursements": 146613.08,
+        "cashOnHand": 1113.97
       }
     },
     "MO-08": {
@@ -2881,9 +2881,9 @@
         "cashOnHand": 553017.29
       },
       "Rachel Peace": {
-        "receipts": 101425.72,
-        "disbursements": 86994.28,
-        "cashOnHand": 14431.44
+        "receipts": 125587.22,
+        "disbursements": 114489.75,
+        "cashOnHand": 11097.47
       }
     },
     "NJ-05": {
@@ -2905,9 +2905,9 @@
         "cashOnHand": 3069516.73
       },
       "Hillary Herzig": {
-        "receipts": 0,
-        "disbursements": 0,
-        "cashOnHand": 0
+        "receipts": 11766,
+        "disbursements": 11151.72,
+        "cashOnHand": 614.28
       }
     },
     "NJ-07": {
@@ -3207,9 +3207,9 @@
         "cashOnHand": 948539.5
       },
       "Mike Lawler": {
-        "receipts": 10317627.15,
-        "disbursements": 8527471.61,
-        "cashOnHand": 1959524.06
+        "receipts": 11145981.43,
+        "disbursements": 10838114.11,
+        "cashOnHand": 477235.84
       }
     },
     "NY-18": {
@@ -3243,9 +3243,9 @@
         "cashOnHand": 490736
       },
       "Ralph Ambrosio": {
-        "receipts": 61545.17,
-        "disbursements": 54202.52,
-        "cashOnHand": 7342.65
+        "receipts": 72115.77,
+        "disbursements": 71955.01,
+        "cashOnHand": 160.76
       }
     },
     "NY-21": {
@@ -3454,9 +3454,9 @@
     },
     "NC-12": {
       "'''[[Alma Adams]]'''": {
-        "receipts": 483374.93,
-        "disbursements": 572787.62,
-        "cashOnHand": 483996.68
+        "receipts": 537278.93,
+        "disbursements": 671866.41,
+        "cashOnHand": 438821.89
       },
       "Jack Codiga": {
         "receipts": 54619.62,
@@ -3465,7 +3465,7 @@
       }
     },
     "NC-13": {
-      "'''[[Paul Barringer (politician)|Paul Barringer]]'''": {
+      "'''[[Paul Barringer (politician, born 1967)|Paul Barringer]]'''": {
         "receipts": 1215150.98,
         "disbursements": 805628.54,
         "cashOnHand": 409522.44
@@ -3555,9 +3555,9 @@
         "cashOnHand": 799134.37
       },
       "Brian Shaver": {
-        "receipts": 59139.52,
-        "disbursements": 32080.8,
-        "cashOnHand": 39322.55
+        "receipts": 67369,
+        "disbursements": 42161.34,
+        "cashOnHand": 37471.49
       }
     },
     "OH-06": {
@@ -3723,9 +3723,9 @@
         "cashOnHand": 2370394.67
       },
       "Mitchell Jacob": {
-        "receipts": 121499.59,
-        "disbursements": 102048.95,
-        "cashOnHand": 19450.64
+        "receipts": 134569.09,
+        "disbursements": 126345.74,
+        "cashOnHand": 8223.35
       }
     },
     "OK-05": {
@@ -3741,7 +3741,7 @@
       }
     },
     "OR-01": {
-      "Suzanne Bonamici": {
+      "'''[[Suzanne Bonamici]]'''": {
         "receipts": 1025138.44,
         "disbursements": 1052468.66,
         "cashOnHand": 518633.9
@@ -3753,7 +3753,7 @@
       }
     },
     "OR-02": {
-      "Cliff Bentz": {
+      "'''[[Cliff Bentz]]'''": {
         "receipts": 1339191.81,
         "disbursements": 955440.24,
         "cashOnHand": 1440096.37
@@ -3765,7 +3765,7 @@
       }
     },
     "OR-03": {
-      "Maxine Dexter": {
+      "'''[[Maxine Dexter]]'''": {
         "receipts": 1297974.78,
         "disbursements": 1131820.95,
         "cashOnHand": 188640.2
@@ -3801,7 +3801,7 @@
       }
     },
     "OR-06": {
-      "Andrea Salinas": {
+      "'''[[Andrea Salinas]]'''": {
         "receipts": 1984298.52,
         "disbursements": 1409715.78,
         "cashOnHand": 636057.38
@@ -3849,19 +3849,19 @@
       }
     },
     "PA-04": {
-      "Madeleine Dean": {
+      "'''[[Madeleine Dean]]'''": {
         "receipts": 1966147.94,
         "disbursements": 1574724.08,
         "cashOnHand": 1360165.01
       },
       "Aurora Stuski": {
-        "receipts": 9750,
-        "disbursements": 10103.75,
-        "cashOnHand": 2353.74
+        "receipts": 12435.5,
+        "disbursements": 14645.87,
+        "cashOnHand": 497.12
       }
     },
     "PA-05": {
-      "Mary Gay Scanlon": {
+      "'''[[Mary Gay Scanlon]]'''": {
         "receipts": 1340757.14,
         "disbursements": 1186796.71,
         "cashOnHand": 471706.2
@@ -3873,7 +3873,7 @@
       }
     },
     "PA-06": {
-      "Chrissy Houlahan": {
+      "'''[[Chrissy Houlahan]]'''": {
         "receipts": 2086891.23,
         "disbursements": 1344776.18,
         "cashOnHand": 4147728.28
@@ -3909,7 +3909,7 @@
       }
     },
     "PA-09": {
-      "Dan Meuser": {
+      "'''[[Dan Meuser]]'''": {
         "receipts": 2129641.48,
         "disbursements": 2133497.62,
         "cashOnHand": 29790.59
@@ -3933,7 +3933,7 @@
       }
     },
     "PA-11": {
-      "Lloyd Smucker": {
+      "'''[[Lloyd Smucker]]'''": {
         "receipts": 1854590.36,
         "disbursements": 2499874.06,
         "cashOnHand": 258808.23
@@ -3945,7 +3945,7 @@
       }
     },
     "PA-12": {
-      "Summer Lee": {
+      "'''[[Summer Lee]]'''": {
         "receipts": 1630367.66,
         "disbursements": 928721.65,
         "cashOnHand": 1713225.12
@@ -3993,7 +3993,7 @@
       }
     },
     "PA-16": {
-      "Mike Kelly": {
+      "'''[[Mike Kelly (Pennsylvania politician)|Mike Kelly]]'''": {
         "receipts": 1414934.57,
         "disbursements": 1418429.95,
         "cashOnHand": 1039192.4
@@ -4005,7 +4005,7 @@
       }
     },
     "PA-17": {
-      "Chris Deluzio": {
+      "'''[[Chris Deluzio]]'''": {
         "receipts": 3815970.07,
         "disbursements": 2945681.72,
         "cashOnHand": 1223960.02
@@ -4071,9 +4071,9 @@
         "cashOnHand": 201218
       },
       "Eunice Lehmacher": {
-        "receipts": 99512.38,
-        "disbursements": 76720.24,
-        "cashOnHand": 22792.14
+        "receipts": 104054.42,
+        "disbursements": 104054.42,
+        "cashOnHand": 0
       }
     },
     "SC-04": {
@@ -4137,7 +4137,7 @@
       }
     },
     "TN-01": {
-      "Diana Harshbarger": {
+      "'''[[Diana Harshbarger]]'''": {
         "receipts": 1536325.23,
         "disbursements": 1088394.36,
         "cashOnHand": 1898700
@@ -4174,9 +4174,9 @@
     },
     "TN-04": {
       "'''[[Victoria Broderick]]'''": {
-        "receipts": 94216.96,
-        "disbursements": 90061.87,
-        "cashOnHand": 11847.54
+        "receipts": 128604.56,
+        "disbursements": 113721.18,
+        "cashOnHand": 22575.83
       },
       "Scott DesJarlais": {
         "receipts": 667181.2,
@@ -4215,8 +4215,8 @@
         "cashOnHand": 358455.25
       },
       "Darden Copeland": {
-        "receipts": 1257202.49,
-        "disbursements": 1183516.61,
+        "receipts": 1260502.49,
+        "disbursements": 1186816.61,
         "cashOnHand": 73685.88
       }
     },
@@ -4227,9 +4227,9 @@
         "cashOnHand": 2719271.07
       },
       "Heidi Kuhn": {
-        "receipts": 112308.98,
-        "disbursements": 105720.36,
-        "cashOnHand": 6588.62
+        "receipts": 136602.05,
+        "disbursements": 135926.53,
+        "cashOnHand": 675.52
       }
     },
     "TN-09": {
@@ -4587,9 +4587,9 @@
         "cashOnHand": 235764
       },
       "Martha Fierro": {
-        "receipts": 585,
-        "disbursements": 93.28,
-        "cashOnHand": 491.72
+        "receipts": 747.5,
+        "disbursements": 554.08,
+        "cashOnHand": 193.42
       }
     },
     "TX-30": {
@@ -4798,9 +4798,9 @@
         "cashOnHand": 222829.62
       },
       "Robert Murray": {
-        "receipts": 1549.87,
-        "disbursements": 41.01,
-        "cashOnHand": 1508.86
+        "receipts": 2039.04,
+        "disbursements": 2039.04,
+        "cashOnHand": 0
       }
     },
     "VA-05": {
@@ -4882,13 +4882,13 @@
         "cashOnHand": 1143115.48
       },
       "Arthur Purves": {
-        "receipts": 5142.86,
-        "disbursements": 5142.86,
-        "cashOnHand": 0
+        "receipts": 40557.57,
+        "disbursements": 20199,
+        "cashOnHand": 20358.57
       }
     },
     "WA-01": {
-      "Suzan DelBene": {
+      "'''[[Suzan DelBene]]'''": {
         "receipts": 4281272.38,
         "disbursements": 4309403.85,
         "cashOnHand": 1035589.14
@@ -4900,7 +4900,7 @@
       }
     },
     "WA-02": {
-      "Rick Larsen": {
+      "'''[[Rick Larsen]]'''": {
         "receipts": 2625476.25,
         "disbursements": 2335436.78,
         "cashOnHand": 537475.94
@@ -4948,7 +4948,7 @@
       }
     },
     "WA-06": {
-      "Emily Randall": {
+      "'''[[Emily Randall]]'''": {
         "receipts": 1422767.38,
         "disbursements": 1281973.75,
         "cashOnHand": 168665.31
@@ -4960,7 +4960,7 @@
       }
     },
     "WA-07": {
-      "Pramila Jayapal": {
+      "'''[[Pramila Jayapal]]'''": {
         "receipts": 2920966.88,
         "disbursements": 3180450.73,
         "cashOnHand": 1753240.92
@@ -4972,7 +4972,7 @@
       }
     },
     "WA-08": {
-      "Kim Schrier": {
+      "'''[[Kim Schrier]]'''": {
         "receipts": 3766607.24,
         "disbursements": 2371337.66,
         "cashOnHand": 3216892.25
@@ -4984,7 +4984,7 @@
       }
     },
     "WA-09": {
-      "Adam Smith": {
+      "'''[[Adam Smith (Washington politician)|Adam Smith]]'''": {
         "receipts": 2202050.79,
         "disbursements": 2145451.5,
         "cashOnHand": 627352.11
@@ -4996,7 +4996,7 @@
       }
     },
     "WA-10": {
-      "Marilyn Strickland": {
+      "'''[[Marilyn Strickland]]'''": {
         "receipts": 1892575.68,
         "disbursements": 1864401.08,
         "cashOnHand": 608762.35
@@ -5026,9 +5026,9 @@
         "cashOnHand": 580624.92
       },
       "Ace Parsi": {
-        "receipts": 276740.66,
-        "disbursements": 187965.35,
-        "cashOnHand": 88775.31
+        "receipts": 294952.44,
+        "disbursements": 293283.86,
+        "cashOnHand": 1668.58
       }
     },
     "WI-01": {
@@ -5063,7 +5063,7 @@
       }
     },
     "WI-04": {
-      "Gwen Moore": {
+      "'''[[Gwen Moore]]'''": {
         "receipts": 1319135.1,
         "disbursements": 1296315.75,
         "cashOnHand": 45066.8
@@ -5075,7 +5075,7 @@
       }
     },
     "WI-05": {
-      "Scott Fitzgerald": {
+      "'''[[Scott Fitzgerald (politician)|Scott Fitzgerald]]'''": {
         "receipts": 1729316.51,
         "disbursements": 1360307,
         "cashOnHand": 1206615.31
@@ -5087,7 +5087,7 @@
       }
     },
     "WI-06": {
-      "Glenn Grothman": {
+      "'''[[Glenn Grothman]]'''": {
         "receipts": 1209007.03,
         "disbursements": 1115971.85,
         "cashOnHand": 615524.89
@@ -5289,9 +5289,9 @@
     },
     "ME": {
       "'''[[Troy Jackson]]''' (replaced [[Graham Platner]])": {
-        "receipts": 26872873.96,
-        "disbursements": 25276003.4,
-        "cashOnHand": 1596870.56
+        "receipts": 0,
+        "disbursements": 0,
+        "cashOnHand": 0
       },
       "Susan Collins": {
         "receipts": 25225468.39,

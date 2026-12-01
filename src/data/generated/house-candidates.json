@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-23T23:52:01.780Z",
+  "fetchedAt": "2026-12-01T01:53:01.374Z",
   "source": "Wikipedia: each state's 2026 House election article infoboxes",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections",
   "districts": {
@@ -1135,7 +1135,7 @@
     ],
     "FL-27": [
       {
-        "name": "Maria Elvira Salazar",
+        "name": "'''[[Maria Elvira Salazar]]'''",
         "party": "R"
       },
       {
@@ -1335,7 +1335,7 @@
     ],
     "IL-01": [
       {
-        "name": "Jonathan Jackson",
+        "name": "'''[[Jonathan Jackson (Illinois politician)|Jonathan Jackson]]'''",
         "party": "D"
       },
       {
@@ -1345,7 +1345,7 @@
     ],
     "IL-02": [
       {
-        "name": "Donna Miller",
+        "name": "'''[[Donna Miller]]'''",
         "party": "D"
       },
       {
@@ -1355,7 +1355,7 @@
     ],
     "IL-03": [
       {
-        "name": "Delia Ramirez",
+        "name": "'''[[Delia Ramirez]]'''",
         "party": "D"
       },
       {
@@ -1375,7 +1375,7 @@
     ],
     "IL-05": [
       {
-        "name": "Mike Quigley",
+        "name": "'''[[Mike Quigley]]'''",
         "party": "D"
       },
       {
@@ -1385,7 +1385,7 @@
     ],
     "IL-06": [
       {
-        "name": "Sean Casten",
+        "name": "'''[[Sean Casten]]'''",
         "party": "D"
       },
       {
@@ -1395,7 +1395,7 @@
     ],
     "IL-07": [
       {
-        "name": "La Shawn Ford",
+        "name": "'''[[La Shawn Ford]]'''",
         "party": "D"
       },
       {
@@ -1405,7 +1405,7 @@
     ],
     "IL-08": [
       {
-        "name": "Melissa Bean",
+        "name": "'''[[Melissa Bean]]'''",
         "party": "D"
       },
       {
@@ -1415,7 +1415,7 @@
     ],
     "IL-09": [
       {
-        "name": "Daniel Biss",
+        "name": "'''[[Daniel Biss]]'''",
         "party": "D"
       },
       {
@@ -1425,7 +1425,7 @@
     ],
     "IL-10": [
       {
-        "name": "Brad Schneider",
+        "name": "'''[[Brad Schneider]]'''",
         "party": "D"
       },
       {
@@ -1435,7 +1435,7 @@
     ],
     "IL-11": [
       {
-        "name": "Bill Foster",
+        "name": "'''[[Bill Foster (politician)|Bill Foster]]'''",
         "party": "D"
       },
       {
@@ -1445,7 +1445,7 @@
     ],
     "IL-12": [
       {
-        "name": "Mike Bost",
+        "name": "'''[[Mike Bost]]'''",
         "party": "R"
       },
       {
@@ -1455,7 +1455,7 @@
     ],
     "IL-13": [
       {
-        "name": "Nikki Budzinski",
+        "name": "'''[[Nikki Budzinski]]'''",
         "party": "D"
       },
       {
@@ -1465,7 +1465,7 @@
     ],
     "IL-14": [
       {
-        "name": "Lauren Underwood",
+        "name": "'''[[Lauren Underwood]]'''",
         "party": "D"
       },
       {
@@ -1475,7 +1475,7 @@
     ],
     "IL-15": [
       {
-        "name": "Mary Miller",
+        "name": "'''[[Mary Miller (politician)|Mary Miller]]'''",
         "party": "R"
       },
       {
@@ -1485,7 +1485,7 @@
     ],
     "IL-16": [
       {
-        "name": "Darin LaHood",
+        "name": "'''[[Darin LaHood]]'''",
         "party": "R"
       },
       {
@@ -1495,7 +1495,7 @@
     ],
     "IL-17": [
       {
-        "name": "Eric Sorensen",
+        "name": "'''[[Eric Sorensen (politician)|Eric Sorensen]]'''",
         "party": "D"
       },
       {
@@ -1525,7 +1525,7 @@
     ],
     "IN-03": [
       {
-        "name": "'''[[Marlin Stutzman]]  '''",
+        "name": "'''[[Marlin Stutzman]]'''",
         "party": "R"
       },
       {
@@ -1535,7 +1535,7 @@
     ],
     "IN-04": [
       {
-        "name": "'''[[Jim Baird   (politician)|Jim Baird]]  '''",
+        "name": "'''[[Jim Baird (politician)|Jim Baird]]'''",
         "party": "R"
       },
       {
@@ -1895,7 +1895,7 @@
     ],
     "MA-01": [
       {
-        "name": "Richard Neal",
+        "name": "'''[[Richard Neal]]'''",
         "party": "D"
       },
       {
@@ -1909,13 +1909,13 @@
         "party": "D"
       },
       {
-        "name": "| party2 =",
-        "party": "| popular_vote2 ="
+        "name": "Write-ins",
+        "party": "| popular_vote2 = 5,409"
       }
     ],
     "MA-03": [
       {
-        "name": "Lori Trahan",
+        "name": "'''[[Lori Trahan]]'''",
         "party": "D"
       },
       {
@@ -1925,7 +1925,7 @@
     ],
     "MA-04": [
       {
-        "name": "Jake Auchincloss",
+        "name": "'''[[Jake Auchincloss]]'''",
         "party": "D"
       },
       {
@@ -1937,11 +1937,15 @@
       {
         "name": "'''[[Katherine Clark]]'''",
         "party": "D"
+      },
+      {
+        "name": "Write-ins",
+        "party": "| popular_vote2 = 5,309"
       }
     ],
     "MA-06": [
       {
-        "name": "Dan Koh",
+        "name": "'''[[Dan Koh]]'''",
         "party": "D"
       },
       {
@@ -1955,13 +1959,13 @@
         "party": "D"
       },
       {
-        "name": "| party2 =",
-        "party": "| popular_vote2 ="
+        "name": "Write-ins",
+        "party": "| popular_vote2 = 5,245"
       }
     ],
     "MA-08": [
       {
-        "name": "Stephen Lynch",
+        "name": "'''[[Stephen Lynch (politician)|Stephen Lynch]]'''",
         "party": "D"
       },
       {
@@ -1971,7 +1975,7 @@
     ],
     "MA-09": [
       {
-        "name": "Bill Keating",
+        "name": "'''[[Bill Keating (politician)|Bill Keating]]'''",
         "party": "D"
       },
       {
@@ -2111,7 +2115,7 @@
     ],
     "MN-01": [
       {
-        "name": "'''[[Jake Johnson (Minnesota politician)|Jake Johnson]]'''",
+        "name": "Jake Johnson",
         "party": "D"
       },
       {
@@ -2951,7 +2955,7 @@
     ],
     "NC-13": [
       {
-        "name": "'''[[Paul Barringer (politician)|Paul Barringer]]'''",
+        "name": "'''[[Paul Barringer (politician, born 1967)|Paul Barringer]]'''",
         "party": "D"
       },
       {
@@ -3181,7 +3185,7 @@
     ],
     "OR-01": [
       {
-        "name": "Suzanne Bonamici",
+        "name": "'''[[Suzanne Bonamici]]'''",
         "party": "D"
       },
       {
@@ -3191,7 +3195,7 @@
     ],
     "OR-02": [
       {
-        "name": "Cliff Bentz",
+        "name": "'''[[Cliff Bentz]]'''",
         "party": "R"
       },
       {
@@ -3201,7 +3205,7 @@
     ],
     "OR-03": [
       {
-        "name": "Maxine Dexter",
+        "name": "'''[[Maxine Dexter]]'''",
         "party": "D"
       },
       {
@@ -3231,7 +3235,7 @@
     ],
     "OR-06": [
       {
-        "name": "Andrea Salinas",
+        "name": "'''[[Andrea Salinas]]'''",
         "party": "D"
       },
       {
@@ -3271,7 +3275,7 @@
     ],
     "PA-04": [
       {
-        "name": "Madeleine Dean",
+        "name": "'''[[Madeleine Dean]]'''",
         "party": "D"
       },
       {
@@ -3281,7 +3285,7 @@
     ],
     "PA-05": [
       {
-        "name": "Mary Gay Scanlon",
+        "name": "'''[[Mary Gay Scanlon]]'''",
         "party": "D"
       },
       {
@@ -3291,7 +3295,7 @@
     ],
     "PA-06": [
       {
-        "name": "Chrissy Houlahan",
+        "name": "'''[[Chrissy Houlahan]]'''",
         "party": "D"
       },
       {
@@ -3321,7 +3325,7 @@
     ],
     "PA-09": [
       {
-        "name": "Dan Meuser",
+        "name": "'''[[Dan Meuser]]'''",
         "party": "R"
       },
       {
@@ -3341,7 +3345,7 @@
     ],
     "PA-11": [
       {
-        "name": "Lloyd Smucker",
+        "name": "'''[[Lloyd Smucker]]'''",
         "party": "R"
       },
       {
@@ -3351,7 +3355,7 @@
     ],
     "PA-12": [
       {
-        "name": "Summer Lee",
+        "name": "'''[[Summer Lee]]'''",
         "party": "D"
       },
       {
@@ -3391,7 +3395,7 @@
     ],
     "PA-16": [
       {
-        "name": "Mike Kelly",
+        "name": "'''[[Mike Kelly (Pennsylvania politician)|Mike Kelly]]'''",
         "party": "R"
       },
       {
@@ -3401,7 +3405,7 @@
     ],
     "PA-17": [
       {
-        "name": "Chris Deluzio",
+        "name": "'''[[Chris Deluzio]]'''",
         "party": "D"
       },
       {
@@ -3511,7 +3515,7 @@
     ],
     "TN-01": [
       {
-        "name": "Diana Harshbarger",
+        "name": "'''[[Diana Harshbarger]]'''",
         "party": "R"
       },
       {
@@ -4141,7 +4145,7 @@
     ],
     "WA-01": [
       {
-        "name": "Suzan DelBene",
+        "name": "'''[[Suzan DelBene]]'''",
         "party": "D"
       },
       {
@@ -4151,7 +4155,7 @@
     ],
     "WA-02": [
       {
-        "name": "Rick Larsen",
+        "name": "'''[[Rick Larsen]]'''",
         "party": "D"
       },
       {
@@ -4191,7 +4195,7 @@
     ],
     "WA-06": [
       {
-        "name": "Emily Randall",
+        "name": "'''[[Emily Randall]]'''",
         "party": "D"
       },
       {
@@ -4201,7 +4205,7 @@
     ],
     "WA-07": [
       {
-        "name": "Pramila Jayapal",
+        "name": "'''[[Pramila Jayapal]]'''",
         "party": "D"
       },
       {
@@ -4211,7 +4215,7 @@
     ],
     "WA-08": [
       {
-        "name": "Kim Schrier",
+        "name": "'''[[Kim Schrier]]'''",
         "party": "D"
       },
       {
@@ -4221,7 +4225,7 @@
     ],
     "WA-09": [
       {
-        "name": "Adam Smith",
+        "name": "'''[[Adam Smith (Washington politician)|Adam Smith]]'''",
         "party": "D"
       },
       {
@@ -4231,7 +4235,7 @@
     ],
     "WA-10": [
       {
-        "name": "Marilyn Strickland",
+        "name": "'''[[Marilyn Strickland]]'''",
         "party": "D"
       },
       {
@@ -4287,7 +4291,7 @@
     ],
     "WI-04": [
       {
-        "name": "Gwen Moore",
+        "name": "'''[[Gwen Moore]]'''",
         "party": "D"
       },
       {
@@ -4297,7 +4301,7 @@
     ],
     "WI-05": [
       {
-        "name": "Scott Fitzgerald",
+        "name": "'''[[Scott Fitzgerald (politician)|Scott Fitzgerald]]'''",
         "party": "R"
       },
       {
@@ -4307,7 +4311,7 @@
     ],
     "WI-06": [
       {
-        "name": "Glenn Grothman",
+        "name": "'''[[Glenn Grothman]]'''",
         "party": "R"
       },
       {
